@@ -1,0 +1,601 @@
+// !$*UTF8*$!
+{
+ archiveVersion = "1";
+ classes = {};
+ objectVersion = "56";
+ objects = {
+  0189424A5A60FED329FA868E = {
+   buildActionMask = "2147483647";
+   files = (
+    CF8A4D27E1C506A7C75A76BE
+   );
+   isa = PBXResourcesBuildPhase;
+   runOnlyForDeploymentPostprocessing = "0";
+  };
+  02E0D83289FD4D6CFEF41EEC = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = ResourcesView.swift;
+   sourceTree = "<group>";
+  };
+  08AE833B5F6424DF6ACEA73B = {
+   fileRef = 983191DE3D6504C8343E8D0F;
+   isa = PBXBuildFile;
+  };
+  0A06C5E2DA34E686D888A695 = {
+   buildConfigurationList = 87F2532CB576F7CE6EB48F72;
+   buildPhases = (
+    9F3002A5D69B22D357A58AA9,
+    99C7943D90D870A50ADE9160,
+    C584AE92222380FB29B6223F
+   );
+   buildRules = ();
+   dependencies = (
+    2A21D9E9044D0B11FAFCCFE3
+   );
+   isa = PBXNativeTarget;
+   name = HomePulseTests;
+   productName = HomePulseTests;
+   productReference = B7480EC88B7F22D0A4757273;
+   productType = "com.apple.product-type.bundle.unit-test";
+  };
+  0D4927DD487DF7926111A682 = {
+   fileRef = FE0F589E6BABB254AD0FEE4A;
+   isa = PBXBuildFile;
+  };
+  0E29E3160FB7A4C41D8EA2CD = {
+   fileRef = 6CCBD0BC1F708B704A0BB8A4;
+   isa = PBXBuildFile;
+  };
+  0E8A3AD980EC179856012B7E = {
+   buildConfigurationList = 4FE71F2A87991572F562EAA3;
+   buildPhases = (
+    BCE16DD0260827ECF338C787,
+    7561BFB015D8F536760CB671,
+    0189424A5A60FED329FA868E
+   );
+   buildRules = ();
+   dependencies = ();
+   isa = PBXNativeTarget;
+   name = HomePulse;
+   productName = HomePulse;
+   productReference = 38A007151ABE87CC01A5B6E9;
+   productType = "com.apple.product-type.application";
+  };
+  1C6332C759B35B5B3487F3CD = {
+   buildSettings = {
+    CLANG_ENABLE_MODULES = YES;
+    CLANG_ENABLE_OBJC_ARC = YES;
+    ENABLE_TESTABILITY = YES;
+    IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+    SDKROOT = iphoneos;
+   };
+   isa = XCBuildConfiguration;
+   name = Debug;
+  };
+  1CF2D212FCB08FC77A97BF34 = {
+   fileRef = B49C355D217FF1C0FF243A68;
+   isa = PBXBuildFile;
+  };
+  1DAD3D464250AF9939B8A57B = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = ResourceMetric.swift;
+   sourceTree = "<group>";
+  };
+  214F41FB8C186B6B172DCA95 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = StatusGuide.swift;
+   sourceTree = "<group>";
+  };
+  2812F5D1ED1BFADEA54F24AB = {
+   fileRef = 1DAD3D464250AF9939B8A57B;
+   isa = PBXBuildFile;
+  };
+  2A21D9E9044D0B11FAFCCFE3 = {
+   isa = PBXTargetDependency;
+   target = 0E8A3AD980EC179856012B7E;
+   targetProxy = 3B07A601889A5C98A1E12C74;
+  };
+  325F10A6957A34D66CB8C0E4 = {
+   children = (
+    482182478A3ECD4745BEA917,
+    FBDC4F23F93125BBEEAE800C,
+    8B7A6DECC0651D269EA794C7
+   );
+   isa = PBXGroup;
+   sourceTree = "<group>";
+  };
+  3685E330EC5277A9DD5661C6 = {
+   isa = PBXFileReference;
+   lastKnownFileType = folder.assetcatalog;
+   path = Assets.xcassets;
+   sourceTree = "<group>";
+  };
+  38A007151ABE87CC01A5B6E9 = {
+   explicitFileType = wrapper.application;
+   includeInIndex = "0";
+   isa = PBXFileReference;
+   path = HomePulse.app;
+   sourceTree = BUILT_PRODUCTS_DIR;
+  };
+  3B07A601889A5C98A1E12C74 = {
+   containerPortal = 98F54143AB4E86B28C3AFEE0;
+   isa = PBXContainerItemProxy;
+   proxyType = 1;
+   remoteGlobalIDString = 0E8A3AD980EC179856012B7E;
+   remoteInfo = HomePulse;
+  };
+  3F79FCEDBC3C7C8C992B87A2 = {
+   fileRef = 662122F12869118E20BF9C69;
+   isa = PBXBuildFile;
+  };
+  482182478A3ECD4745BEA917 = {
+   children = (
+    6CCBD0BC1F708B704A0BB8A4,
+    BF657CFE8769AAE6C0570C29,
+    58492F208780FA5EF3807E8F,
+    54FE5E34995DE10F87DF7B85,
+    3685E330EC5277A9DD5661C6,
+    6EE67047A4B2648DDBB08231,
+    529389268FE012CA42456275
+   );
+   isa = PBXGroup;
+   path = HomePulse;
+   sourceTree = "<group>";
+  };
+  496C0177A95203E75B66F388 = {
+   fileRef = DE37AAF695C983F816FEB9ED;
+   isa = PBXBuildFile;
+  };
+  4FE71F2A87991572F562EAA3 = {
+   buildConfigurations = (
+    FAA7255682251B39E2A9E0EE,
+    68120FA0DEBB83CCC432450D
+   );
+   defaultConfigurationIsVisible = "0";
+   defaultConfigurationName = Release;
+   isa = XCConfigurationList;
+  };
+  529389268FE012CA42456275 = {
+   children = (
+    B49C355D217FF1C0FF243A68
+   );
+   isa = PBXGroup;
+   path = ViewModels;
+   sourceTree = "<group>";
+  };
+  52B1B6576A06BA0493780F27 = {
+   buildSettings = {
+    BUNDLE_LOADER = "$(TEST_HOST)";
+    CODE_SIGN_STYLE = Automatic;
+    ENABLE_TESTABILITY = YES;
+    GENERATE_INFOPLIST_FILE = YES;
+    IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+    PRODUCT_BUNDLE_IDENTIFIER = com.homepulse.student.tests;
+    PRODUCT_NAME = "$(TARGET_NAME)";
+    SDKROOT = iphoneos;
+    SWIFT_VERSION = "5.0";
+    TARGETED_DEVICE_FAMILY = "1";
+    TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HomePulse.app/HomePulse";
+   };
+   isa = XCBuildConfiguration;
+   name = Debug;
+  };
+  54FE5E34995DE10F87DF7B85 = {
+   children = (
+    69EA816641457492558DDB72,
+    D07BC83D69B33CBB4C857063,
+    D9130E9F1AAD3F03C6A190FF,
+    214F41FB8C186B6B172DCA95,
+    845DCDA61A1118C9179DC661
+   );
+   isa = PBXGroup;
+   path = Components;
+   sourceTree = "<group>";
+  };
+  58492F208780FA5EF3807E8F = {
+   children = (
+    02E0D83289FD4D6CFEF41EEC,
+    F8BAB62F3EDCE5B476CB61DA,
+    B4D1FC7E20CAFB535E6B1E9F,
+    EDFD9B12B1C13884629128C3,
+    B470E696D9A677630D439D65,
+    DE37AAF695C983F816FEB9ED
+   );
+   isa = PBXGroup;
+   path = Views;
+   sourceTree = "<group>";
+  };
+  5A048A5962D239BE0A1D024E = {
+   fileRef = B4D1FC7E20CAFB535E6B1E9F;
+   isa = PBXBuildFile;
+  };
+  5C7D35FCE01F3F2FF0EFAD97 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = MonitoringSnapshot.swift;
+   sourceTree = "<group>";
+  };
+  60858F69E53056A96C6B8CD1 = {
+   fileRef = 214F41FB8C186B6B172DCA95;
+   isa = PBXBuildFile;
+  };
+  662122F12869118E20BF9C69 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = KeychainService.swift;
+   sourceTree = "<group>";
+  };
+  68120FA0DEBB83CCC432450D = {
+   buildSettings = {
+    ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+    CODE_SIGN_STYLE = Automatic;
+    CURRENT_PROJECT_VERSION = "1";
+    DEVELOPMENT_ASSET_PATHS = "";
+    ENABLE_PREVIEWS = YES;
+    GENERATE_INFOPLIST_FILE = YES;
+    INFOPLIST_KEY_CFBundleDisplayName = HomePulse;
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+    INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+    IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+    MARKETING_VERSION = "1.0";
+    PRODUCT_BUNDLE_IDENTIFIER = com.homepulse.student;
+    PRODUCT_NAME = "$(TARGET_NAME)";
+    SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+    SWIFT_EMIT_LOC_STRINGS = YES;
+    SWIFT_OPTIMIZATION_LEVEL = "-O";
+    SWIFT_VERSION = "5.0";
+    TARGETED_DEVICE_FAMILY = "1";
+   };
+   isa = XCBuildConfiguration;
+   name = Release;
+  };
+  69EA816641457492558DDB72 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = HomePulseTheme.swift;
+   sourceTree = "<group>";
+  };
+  6CCBD0BC1F708B704A0BB8A4 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = HomePulseApp.swift;
+   sourceTree = "<group>";
+  };
+  6EE67047A4B2648DDBB08231 = {
+   children = (
+    B67736B2C71E5291D8411C53,
+    662122F12869118E20BF9C69,
+    CD5E02D8FB807BA27956388A
+   );
+   isa = PBXGroup;
+   path = Services;
+   sourceTree = "<group>";
+  };
+  751CCD7F265078C69FB3EF89 = {
+   fileRef = B67736B2C71E5291D8411C53;
+   isa = PBXBuildFile;
+  };
+  7561BFB015D8F536760CB671 = {
+   buildActionMask = "2147483647";
+   files = ();
+   isa = PBXFrameworksBuildPhase;
+   runOnlyForDeploymentPostprocessing = "0";
+  };
+  80FAC02A0BD5812E2A00F339 = {
+   fileRef = AEAE4B28CDFF08F590396BA5;
+   isa = PBXBuildFile;
+  };
+  814BC1733EB02F9DB646EA9C = {
+   fileRef = 5C7D35FCE01F3F2FF0EFAD97;
+   isa = PBXBuildFile;
+  };
+  845DCDA61A1118C9179DC661 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = ConnectionRow.swift;
+   sourceTree = "<group>";
+  };
+  87F2532CB576F7CE6EB48F72 = {
+   buildConfigurations = (
+    52B1B6576A06BA0493780F27,
+    D025CE8650EA16CD13D6181B
+   );
+   defaultConfigurationIsVisible = 0;
+   defaultConfigurationName = Release;
+   isa = XCConfigurationList;
+  };
+  8B7212A5EF49F64ACD4F072A = {
+   buildSettings = {
+    CLANG_ENABLE_MODULES = YES;
+    CLANG_ENABLE_OBJC_ARC = YES;
+    IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+    SDKROOT = iphoneos;
+   };
+   isa = XCBuildConfiguration;
+   name = Release;
+  };
+  8B7A6DECC0651D269EA794C7 = {
+   children = (
+    AEAE4B28CDFF08F590396BA5
+   );
+   isa = PBXGroup;
+   path = HomePulseTests;
+   sourceTree = "<group>";
+  };
+  983191DE3D6504C8343E8D0F = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = HealthStatus.swift;
+   sourceTree = "<group>";
+  };
+  98F54143AB4E86B28C3AFEE0 = {
+   attributes = {
+    BuildIndependentTargetsInParallel = YES;
+    LastSwiftUpdateCheck = "1600";
+    LastUpgradeCheck = "1600";
+    TargetAttributes = {
+     0E8A3AD980EC179856012B7E = {
+      CreatedOnToolsVersion = "16.0";
+     };
+    };
+   };
+   buildConfigurationList = BC7E287B75C6D3E574547D08;
+   compatibilityVersion = "Xcode 14.0";
+   developmentRegion = en;
+   hasScannedForEncodings = "0";
+   isa = PBXProject;
+   knownRegions = (
+    en,
+    Base
+   );
+   mainGroup = 325F10A6957A34D66CB8C0E4;
+   productRefGroup = FBDC4F23F93125BBEEAE800C;
+   projectDirPath = "";
+   projectRoot = "";
+   targets = (
+    0E8A3AD980EC179856012B7E,
+    0A06C5E2DA34E686D888A695
+   );
+  };
+  99C7943D90D870A50ADE9160 = {
+   buildActionMask = 2147483647;
+   files = ();
+   isa = PBXFrameworksBuildPhase;
+   runOnlyForDeploymentPostprocessing = 0;
+  };
+  9F3002A5D69B22D357A58AA9 = {
+   buildActionMask = 2147483647;
+   files = (
+    80FAC02A0BD5812E2A00F339
+   );
+   isa = PBXSourcesBuildPhase;
+   runOnlyForDeploymentPostprocessing = 0;
+  };
+  A31BB1A6DBAEC8F2F0DDCB94 = {
+   fileRef = 845DCDA61A1118C9179DC661;
+   isa = PBXBuildFile;
+  };
+  AEAE4B28CDFF08F590396BA5 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = HomePulseTests.swift;
+   sourceTree = "<group>";
+  };
+  AF8B78362F22F185F3A43807 = {
+   fileRef = EDFD9B12B1C13884629128C3;
+   isa = PBXBuildFile;
+  };
+  B318F91F0BE499AB0D9ABA39 = {
+   fileRef = CD5E02D8FB807BA27956388A;
+   isa = PBXBuildFile;
+  };
+  B470E696D9A677630D439D65 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = AddServerView.swift;
+   sourceTree = "<group>";
+  };
+  B49C355D217FF1C0FF243A68 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = MonitoringStore.swift;
+   sourceTree = "<group>";
+  };
+  B4D1FC7E20CAFB535E6B1E9F = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = SettingsView.swift;
+   sourceTree = "<group>";
+  };
+  B67736B2C71E5291D8411C53 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = ConnectionAddressValidator.swift;
+   sourceTree = "<group>";
+  };
+  B7480EC88B7F22D0A4757273 = {
+   explicitFileType = wrapper.cfbundle;
+   includeInIndex = 0;
+   isa = PBXFileReference;
+   path = HomePulseTests.xctest;
+   sourceTree = BUILT_PRODUCTS_DIR;
+  };
+  BC7E287B75C6D3E574547D08 = {
+   buildConfigurations = (
+    1C6332C759B35B5B3487F3CD,
+    8B7212A5EF49F64ACD4F072A
+   );
+   defaultConfigurationIsVisible = "0";
+   defaultConfigurationName = Release;
+   isa = XCConfigurationList;
+  };
+  BCE16DD0260827ECF338C787 = {
+   buildActionMask = "2147483647";
+   files = (
+    0E29E3160FB7A4C41D8EA2CD,
+    08AE833B5F6424DF6ACEA73B,
+    2812F5D1ED1BFADEA54F24AB,
+    F49760A3C5A53DA43FDB078E,
+    CA47C9F7E7BB657387AAEFB3,
+    EC8F2AA28408F0A4D213A0C7,
+    60858F69E53056A96C6B8CD1,
+    DB992A0A03A2153B792CF84C,
+    D9893087E8AB808B29F2CA45,
+    0D4927DD487DF7926111A682,
+    A31BB1A6DBAEC8F2F0DDCB94,
+    5A048A5962D239BE0A1D024E,
+    AF8B78362F22F185F3A43807,
+    DDBF9413BAD22C0200011100,
+    814BC1733EB02F9DB646EA9C,
+    751CCD7F265078C69FB3EF89,
+    3F79FCEDBC3C7C8C992B87A2,
+    B318F91F0BE499AB0D9ABA39,
+    1CF2D212FCB08FC77A97BF34,
+    496C0177A95203E75B66F388
+   );
+   isa = PBXSourcesBuildPhase;
+   runOnlyForDeploymentPostprocessing = "0";
+  };
+  BF657CFE8769AAE6C0570C29 = {
+   children = (
+    983191DE3D6504C8343E8D0F,
+    1DAD3D464250AF9939B8A57B,
+    FE0F589E6BABB254AD0FEE4A,
+    5C7D35FCE01F3F2FF0EFAD97
+   );
+   isa = PBXGroup;
+   path = Models;
+   sourceTree = "<group>";
+  };
+  C584AE92222380FB29B6223F = {
+   buildActionMask = 2147483647;
+   files = ();
+   isa = PBXResourcesBuildPhase;
+   runOnlyForDeploymentPostprocessing = 0;
+  };
+  CA47C9F7E7BB657387AAEFB3 = {
+   fileRef = D07BC83D69B33CBB4C857063;
+   isa = PBXBuildFile;
+  };
+  CD5E02D8FB807BA27956388A = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = MonitoringService.swift;
+   sourceTree = "<group>";
+  };
+  CF8A4D27E1C506A7C75A76BE = {
+   fileRef = 3685E330EC5277A9DD5661C6;
+   isa = PBXBuildFile;
+  };
+  D025CE8650EA16CD13D6181B = {
+   buildSettings = {
+    BUNDLE_LOADER = "$(TEST_HOST)";
+    CODE_SIGN_STYLE = Automatic;
+    GENERATE_INFOPLIST_FILE = YES;
+    IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+    PRODUCT_BUNDLE_IDENTIFIER = com.homepulse.student.tests;
+    PRODUCT_NAME = "$(TARGET_NAME)";
+    SDKROOT = iphoneos;
+    SWIFT_VERSION = "5.0";
+    TARGETED_DEVICE_FAMILY = "1";
+    TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HomePulse.app/HomePulse";
+   };
+   isa = XCBuildConfiguration;
+   name = Release;
+  };
+  D07BC83D69B33CBB4C857063 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = StatusBadge.swift;
+   sourceTree = "<group>";
+  };
+  D9130E9F1AAD3F03C6A190FF = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = ResourceRow.swift;
+   sourceTree = "<group>";
+  };
+  D9893087E8AB808B29F2CA45 = {
+   fileRef = F8BAB62F3EDCE5B476CB61DA;
+   isa = PBXBuildFile;
+  };
+  DB992A0A03A2153B792CF84C = {
+   fileRef = 02E0D83289FD4D6CFEF41EEC;
+   isa = PBXBuildFile;
+  };
+  DDBF9413BAD22C0200011100 = {
+   fileRef = B470E696D9A677630D439D65;
+   isa = PBXBuildFile;
+  };
+  DE37AAF695C983F816FEB9ED = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = DashboardView.swift;
+   sourceTree = "<group>";
+  };
+  EC8F2AA28408F0A4D213A0C7 = {
+   fileRef = D9130E9F1AAD3F03C6A190FF;
+   isa = PBXBuildFile;
+  };
+  EDFD9B12B1C13884629128C3 = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = ConnectionsView.swift;
+   sourceTree = "<group>";
+  };
+  F49760A3C5A53DA43FDB078E = {
+   fileRef = 69EA816641457492558DDB72;
+   isa = PBXBuildFile;
+  };
+  F8BAB62F3EDCE5B476CB61DA = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = ResourceDetailView.swift;
+   sourceTree = "<group>";
+  };
+  FAA7255682251B39E2A9E0EE = {
+   buildSettings = {
+    ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+    CODE_SIGN_STYLE = Automatic;
+    CURRENT_PROJECT_VERSION = "1";
+    DEVELOPMENT_ASSET_PATHS = "";
+    ENABLE_PREVIEWS = YES;
+    ENABLE_TESTABILITY = YES;
+    GENERATE_INFOPLIST_FILE = YES;
+    INFOPLIST_KEY_CFBundleDisplayName = HomePulse;
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+    INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+    IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+    MARKETING_VERSION = "1.0";
+    PRODUCT_BUNDLE_IDENTIFIER = com.homepulse.student;
+    PRODUCT_NAME = "$(TARGET_NAME)";
+    SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+    SWIFT_EMIT_LOC_STRINGS = YES;
+    SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+    SWIFT_VERSION = "5.0";
+    TARGETED_DEVICE_FAMILY = "1";
+   };
+   isa = XCBuildConfiguration;
+   name = Debug;
+  };
+  FBDC4F23F93125BBEEAE800C = {
+   children = (
+    38A007151ABE87CC01A5B6E9,
+    B7480EC88B7F22D0A4757273
+   );
+   isa = PBXGroup;
+   name = Products;
+   sourceTree = "<group>";
+  };
+  FE0F589E6BABB254AD0FEE4A = {
+   isa = PBXFileReference;
+   lastKnownFileType = sourcecode.swift;
+   path = ServerConnection.swift;
+   sourceTree = "<group>";
+  };
+ };
+ rootObject = 98F54143AB4E86B28C3AFEE0;
+}
